@@ -1,6 +1,114 @@
+
 <!doctype html>
-<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f6f4ee"><title>À mesa | Cardápio do casal</title><link rel="stylesheet" href="style.css"><script defer src="app.js"></script></head>
-<body><main class="shell"><header class="top"><a class="brand" href="#">à mesa<span>.</span></a><span class="eyebrow">NOSSA ROTINA, NOSSO RITMO</span></header><section class="hero"><div><p class="eyebrow">CARDÁPIO FLEXÍVEL / 01</p><h1>Comer bem,<br><em>sem complicar.</em></h1><p>Escolha o que dá vontade de comer hoje. Sem calendário obrigatório, sem duas cozinhas.</p></div><div class="hero-art" aria-hidden="true"><svg viewBox="0 0 200 200"><circle cx="100" cy="100" r="82" fill="#f9f6e8" stroke="#c5d0b4" stroke-width="2"/><circle cx="100" cy="100" r="66" fill="#e7e8d7"/><path d="M54 107 Q34 76 65 52 Q93 40 107 71 Q92 111 54 107" fill="#78935c"/><path d="M56 105L88 62M68 88L55 72M75 79L96 83" stroke="#d9e7b9" stroke-width="3" fill="none"/><path d="M111 48 Q151 44 160 83 Q148 105 114 91 Q99 72 111 48" fill="#d88c56"/><path d="M119 55L147 85M130 52L154 76M112 65L137 91" stroke="#ad623b" stroke-width="3"/><path d="M48 123Q74 99 103 120Q118 152 91 163Q56 170 48 123" fill="#fffaf0"/><g fill="#b4a68c"><ellipse cx="70" cy="129" rx="3" ry="7"/><ellipse cx="84" cy="145" rx="3" ry="7" transform="rotate(40 84 145)"/><ellipse cx="95" cy="129" rx="3" ry="7"/><ellipse cx="65" cy="147" rx="3" ry="7"/></g><g fill="#9d6451"><ellipse cx="133" cy="123" rx="14" ry="9" transform="rotate(-30 133 123)"/><ellipse cx="150" cy="137" rx="14" ry="9"/><ellipse cx="126" cy="151" rx="13" ry="9" transform="rotate(30 126 151)"/></g></svg></div></section>
-<section class="profilebar"><div class="tabs" role="group" aria-label="Pessoa"><button data-person="matheus" aria-pressed="true">Matheus</button><button data-person="larissa" aria-pressed="false">Larissa</button></div><span id="goal" class="goal"></span></section>
-<section class="summary" aria-label="Resumo do dia"><div class="metric"><span>ENERGIA DO DIA</span><strong id="calories">0</strong><small id="calGoal"></small><div class="track"><i id="calBar"></i></div></div><div class="metric"><span>PROTEÍNAS</span><strong id="protein">0</strong><small id="proGoal"></small><div class="track"><i id="proBar"></i></div></div><div class="metric note"><span>SEU PLANEJAMENTO</span><strong id="count">0 / 5</strong><small id="difference"></small><button id="reset" class="link">Limpar escolhas</button></div></section>
-<section class="intro"><div><p class="eyebrow">ESCOLHA LIVRE</p><h2>Monte seu dia</h2></div><p>Toque em uma opção por refeição. Almoço e jantar são intercambiáveis.</p></section><div id="menu"></div><aside class="tips"><h2>Pequenos hábitos, grandes resultados.</h2><p id="personalTip"></p><p>Pesos de alimentos já preparados e sem ossos. Calorias e proteínas são estimativas da planilha; confira rótulos, óleo e receitas. As metas são referências, não limites rígidos. Reavalie em 3–4 semanas.</p><p>Congele marmitas extras e mantenha lanches refrigerados. Para colesterol elevado ou suspeita de lipedema, procure avaliação profissional.</p></aside><footer>à mesa. — feito para a nossa rotina.</footer></main><div id="live" class="sr" aria-live="polite"></div></body></html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="#f6f4ee">
+    <title>À mesa | Cardápio do casal</title>
+    <link rel="stylesheet" href="style.css?v=2">
+    <script defer src="app.js?v=2"></script>
+</head>
+
+<body>
+    <main class="shell">
+        <header class="top">
+            <a class="brand" href="#">à mesa<span>.</span></a>
+            <span class="eyebrow">NOSSA ROTINA, NOSSO RITMO</span>
+        </header>
+
+        <section class="hero">
+            <div>
+                <p class="eyebrow">CARDÁPIO FLEXÍVEL / 02</p>
+                <h1>Comer bem,<br><em>sem complicar.</em></h1>
+                <p>Escolha o que dá vontade de comer hoje. Sem calendário obrigatório, sem duas cozinhas.</p>
+            </div>
+
+            <div class="hero-art" aria-hidden="true">
+                <svg viewBox="0 0 200 200">
+                    <circle cx="100" cy="100" r="82" fill="#f9f6e8" stroke="#c5d0b4" stroke-width="2"/>
+                    <circle cx="100" cy="100" r="66" fill="#e7e8d7"/>
+                    <path d="M54 107 Q34 76 65 52 Q93 40 107 71 Q92 111 54 107" fill="#78935c"/>
+                    <path d="M56 105L88 62M68 88L55 72M75 79L96 83" stroke="#d9e7b9" stroke-width="3" fill="none"/>
+                    <path d="M111 48 Q151 44 160 83 Q148 105 114 91 Q99 72 111 48" fill="#d88c56"/>
+                    <path d="M119 55L147 85M130 52L154 76M112 65L137 91" stroke="#ad623b" stroke-width="3"/>
+                    <path d="M48 123Q74 99 103 120Q118 152 91 163Q56 170 48 123" fill="#fffaf0"/>
+                    <g fill="#b4a68c">
+                        <ellipse cx="70" cy="129" rx="3" ry="7"/>
+                        <ellipse cx="84" cy="145" rx="3" ry="7" transform="rotate(40 84 145)"/>
+                        <ellipse cx="95" cy="129" rx="3" ry="7"/>
+                        <ellipse cx="65" cy="147" rx="3" ry="7"/>
+                    </g>
+                    <g fill="#9d6451">
+                        <ellipse cx="133" cy="123" rx="14" ry="9" transform="rotate(-30 133 123)"/>
+                        <ellipse cx="150" cy="137" rx="14" ry="9"/>
+                        <ellipse cx="126" cy="151" rx="13" ry="9" transform="rotate(30 126 151)"/>
+                    </g>
+                </svg>
+            </div>
+        </section>
+
+        <section class="profilebar">
+            <div class="tabs" role="group" aria-label="Pessoa">
+                <button data-person="matheus" aria-pressed="true">Matheus</button>
+                <button data-person="larissa" aria-pressed="false">Larissa</button>
+            </div>
+            <span id="goal" class="goal"></span>
+        </section>
+
+        <section class="summary" aria-label="Resumo do dia">
+            <div class="metric">
+                <span>ENERGIA DO DIA</span>
+                <strong id="calories">0</strong>
+                <small id="calGoal"></small>
+                <div class="track"><i id="calBar"></i></div>
+            </div>
+
+            <div class="metric">
+                <span>PROTEÍNAS</span>
+                <strong id="protein">0</strong>
+                <small id="proGoal"></small>
+                <div class="track"><i id="proBar"></i></div>
+            </div>
+
+            <div class="metric note">
+                <span>SEU PLANEJAMENTO</span>
+                <strong id="count">0 / 5</strong>
+                <small id="difference"></small>
+                <button id="reset" class="link">Limpar escolhas</button>
+            </div>
+        </section>
+
+        <section class="intro">
+            <div>
+                <p class="eyebrow">ESCOLHA LIVRE</p>
+                <h2>Monte seu dia</h2>
+            </div>
+            <p>Toque em uma opção por refeição. Almoço e jantar são intercambiáveis.</p>
+        </section>
+
+        <div id="menu"></div>
+
+        <aside class="tips">
+            <h2>Pequenos hábitos, grandes resultados.</h2>
+            <p id="personalTip"></p>
+            <p>
+                Pesos de alimentos já preparados e sem ossos.
+                Calorias e proteínas são estimativas nutricionais;
+                confira rótulos, óleo e receitas.
+                As metas são referências, não limites rígidos.
+                Reavalie em 3–4 semanas.
+            </p>
+            <p>
+                Congele marmitas extras e mantenha lanches refrigerados.
+                Para colesterol elevado ou suspeita de lipedema,
+                procure avaliação profissional.
+            </p>
+        </aside>
+
+        <footer>à mesa. — feito para a nossa rotina.</footer>
+    </main>
+
+    <div id="live" class="sr" aria-live="polite"></div>
+</body>
+</html>
